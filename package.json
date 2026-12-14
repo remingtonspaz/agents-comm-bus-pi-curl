@@ -1,6 +1,6 @@
 {
   "name": "@agents-comm-bus/pi-curl",
-  "version": "0.1.5",
+  "version": "0.1.7",
   "description": "Pi host extension for agents-comm-bus — curl comm (bundles the shared pi-core).",
   "type": "module",
   "keywords": [
@@ -16,7 +16,7 @@
     ]
   },
   "dependencies": {
-    "@agents-comm-bus/pi-core": "git+https://github.com/remingtonspaz/agents-comm-bus-pi-core.git#2d2f1d6a65699e7e08603fae6025fa0799aff2cc"
+    "@agents-comm-bus/pi-core": "git+https://github.com/remingtonspaz/agents-comm-bus-pi-core.git#309fd5ad23a4d085a17479e638024790c5555fe6"
   },
   "bundledDependencies": [
     "@agents-comm-bus/pi-core"
